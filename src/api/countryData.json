@@ -1,0 +1,128 @@
+[
+  {
+    "id": 1,
+    "countryName": "World",
+    "capital": "No Capital",
+    "population": "Null",
+    "interestingFact": "There are 195 countries in the world today, including 193 United Nations member states and 2 observer states."
+  },
+  {
+    "id": 2,
+    "countryName": "Nepal",
+    "capital": "Kathmandu",
+    "population": 29609623,
+    "interestingFact": "Nepal is home to Mount Everest, the tallest mountain in the world, standing at 8,848 meters."
+  },
+  {
+    "id": 3,
+    "countryName": "Egypt",
+    "capital": "Cairo",
+    "population": 104258327,
+    "interestingFact": "The Pyramids of Giza are one of the Seven Wonders of the Ancient World."
+  },
+  {
+    "id": 4,
+    "countryName": "Australia",
+    "capital": "Canberra",
+    "population": 25687041,
+    "interestingFact": "Australia is home to the Great Barrier Reef, the largest coral reef system in the world."
+  },
+  {
+    "id": 5,
+    "countryName": "Brazil",
+    "capital": "Brasilia",
+    "population": 213993437,
+    "interestingFact": "Brazil is home to the Amazon Rainforest, the largest tropical rainforest in the world."
+  },
+  {
+    "id": 6,
+    "countryName": "France",
+    "capital": "Paris",
+    "population": 67407241,
+    "interestingFact": "The Eiffel Tower in Paris was once the tallest man-made structure in the world."
+  },
+  {
+    "id": 7,
+    "countryName": "Russia",
+    "capital": "Moscow",
+    "population": 1324216107,
+    "interestingFact": "Russia is the largest country in the world by area, covering more than 17 million square kilometers."
+  },
+  {
+    "id": 8,
+    "countryName": "China",
+    "capital": "Beijing",
+    "population": 1444216107,
+    "interestingFact": "The Great Wall of China is visible from space on rare occasions."
+  },
+  {
+    "id": 9,
+    "countryName": "Japan",
+    "capital": "Tokyo",
+    "population": 125800000,
+    "interestingFact": "Japan is home to the world's oldest continuously operating company, founded in 578 AD."
+  },
+  {
+    "id": 10,
+    "countryName": "Canada",
+    "capital": "Ottawa",
+    "population": 38008005,
+    "interestingFact": "Canada has the longest coastline of any country in the world."
+  },
+  {
+    "id": 11,
+    "countryName": "India",
+    "capital": "New Delhi",
+    "population": 1417173173,
+    "interestingFact": "India is the world's largest democracy with over 900 million eligible voters."
+  },
+  {
+    "id": 12,
+    "countryName": "United States",
+    "capital": "Washington, D.C.",
+    "population": 331893745,
+    "interestingFact": "The U.S. has the largest economy in the world."
+  },
+  {
+    "id": 13,
+    "countryName": "United Kingdom",
+    "capital": "London",
+    "population": 68207114,
+    "interestingFact": "The UK is home to the world’s oldest parliamentary democracy."
+  },
+  {
+    "id": 14,
+    "countryName": "Germany",
+    "capital": "Berlin",
+    "population": 83900471,
+    "interestingFact": "Germany is known for its Autobahn, which has stretches with no speed limit."
+  },
+  {
+    "id": 15,
+    "countryName": "Italy",
+    "capital": "Rome",
+    "population": 59554023,
+    "interestingFact": "Rome is home to the Vatican City, the smallest country in the world."
+  },
+  {
+    "id": 16,
+    "countryName": "South Africa",
+    "capital": "Pretoria",
+    "population": 60042000,
+    "interestingFact": "South Africa has three capital cities: Pretoria, Cape Town, and Bloemfontein."
+  },
+  {
+    "id": 17,
+    "countryName": "Mexico",
+    "capital": "Mexico City",
+    "population": 126014024,
+    "interestingFact": "Mexico introduced chocolate, tomatoes, and corn to the world."
+  },
+  {
+    "id": 18,
+    "countryName": "South Korea",
+    "capital": "Seoul",
+    "population": 51780579,
+    "interestingFact": "South Korea has the world's fastest average internet speed."
+  }
+]
